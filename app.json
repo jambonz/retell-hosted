@@ -40,5 +40,10 @@
       "description": "If checked then any SIP headers beginning with X- will be forwarded from the inbound to the outbound leg",
       "type": "boolean",
       "default": false
+    },
+     "DIAL_TIMEOUT": {
+      "description": "Seconds to ring the PSTN number Retell transfers or dials to before giving up (jambonz default 60). Set it higher than the ring time configured in Retell so Retell decides when to stop ringing",
+      "type": "number",
+      "required": false
     }
   }}
